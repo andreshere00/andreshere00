@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" width="800" height="456" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Business · InnoIT and use cases"><title>Business · InnoIT and use cases</title><desc>Infographic of business results at Moody's, BBVA and Cabify, career timeline and use cases presented.</desc>
+<rect width="800" height="456" rx="14" fill="#f6f8fc"/>
+<rect width="800" height="78" rx="14" fill="#141b41"/><rect y="60" width="800" height="18" fill="#141b41"/>
+<rect x="28" y="64" width="64" height="4" rx="2" fill="#f79824"/>
+<text x="28" y="38" font-size="24" fill="#fff" font-weight="700" text-anchor="start">Business · InnoIT and use cases</text>
+<text x="28" y="58" font-size="13" fill="#b8c2e0" font-weight="400" text-anchor="start">Production AI in banking and finance, plus real-company use cases</text>
+<rect x="28" y="100" width="176" height="84" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="28" y="100" width="5" height="84" rx="2.5" fill="#f79824"/>
+<text x="48" y="142" font-size="23" fill="#f79824" font-weight="700" text-anchor="start">4-5 d → 10 min</text>
+<text x="48" y="164" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Early Warning reports</text>
+<rect x="216" y="100" width="176" height="84" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="216" y="100" width="5" height="84" rx="2.5" fill="#03b5aa"/>
+<text x="236" y="142" font-size="23" fill="#03b5aa" font-weight="700" text-anchor="start">98%</text>
+<text x="236" y="164" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">BBVA Claims accuracy</text>
+<rect x="404" y="100" width="176" height="84" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="404" y="100" width="5" height="84" rx="2.5" fill="#306bac"/>
+<text x="424" y="142" font-size="23" fill="#306bac" font-weight="700" text-anchor="start">&lt; 3 min</text>
+<text x="424" y="164" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">complaint e-mail triage</text>
+<rect x="592" y="100" width="176" height="84" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="592" y="100" width="5" height="84" rx="2.5" fill="#fdca40"/>
+<text x="612" y="142" font-size="23" fill="#f79824" font-weight="700" text-anchor="start">300+ issues</text>
+<text x="612" y="164" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">98.7% handled at Moody's</text>
+<text x="28" y="222" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">Where it happened</text>
+<line x1="60" y1="262" x2="740" y2="262" stroke="#c9d2e8" stroke-width="3"/>
+<circle cx="60" cy="262" r="9" fill="#f79824" stroke="#fff" stroke-width="3"/>
+<text x="40" y="292" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">Cabify</text>
+<text x="40" y="310" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Data Scientist</text>
+<text x="40" y="326" font-size="11" fill="#5b6482" font-weight="400" text-anchor="start">Dec 2021 – Jun 2022</text>
+<circle cx="250" cy="262" r="9" fill="#03b5aa" stroke="#fff" stroke-width="3"/>
+<text x="230" y="292" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">The Cliff</text>
+<text x="230" y="310" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">DevOps &amp; MLOps</text>
+<text x="230" y="326" font-size="11" fill="#5b6482" font-weight="400" text-anchor="start">Feb – Sep 2024</text>
+<circle cx="440" cy="262" r="9" fill="#306bac" stroke="#fff" stroke-width="3"/>
+<text x="420" y="292" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">BBVA · Minsait</text>
+<text x="420" y="310" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">ML Engineer</text>
+<text x="420" y="326" font-size="11" fill="#5b6482" font-weight="400" text-anchor="start">Sep 2024 – Feb 2026</text>
+<circle cx="630" cy="262" r="9" fill="#141b41" stroke="#fff" stroke-width="3"/>
+<text x="610" y="292" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">Moody's · InnoIT</text>
+<text x="610" y="310" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Forward Deployed AI Eng.</text>
+<text x="610" y="326" font-size="11" fill="#5b6482" font-weight="400" text-anchor="start">Feb 2026 – today</text>
+<text x="28" y="362" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">Use cases and talks</text>
+<rect x="28" y="374" width="236" height="62" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="28" y="374" width="5" height="62" rx="2.5" fill="#03b5aa"/>
+<text x="46" y="400" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">ML use cases</text>
+<text x="46" y="421" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">idealista · Cabify · Spotify · Uber</text>
+<rect x="278" y="374" width="236" height="62" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="278" y="374" width="5" height="62" rx="2.5" fill="#306bac"/>
+<text x="296" y="400" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">AI, Data &amp; Software roles</text>
+<text x="296" y="421" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">talk for HR and business teams</text>
+<rect x="528" y="374" width="236" height="62" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="528" y="374" width="5" height="62" rx="2.5" fill="#f79824"/>
+<text x="546" y="400" font-size="14" fill="#141b41" font-weight="700" text-anchor="start">PresentIA</text>
+<text x="546" y="421" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">prompt → editable PowerPoint (MVP)</text>
+</svg>

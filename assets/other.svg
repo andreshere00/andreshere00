@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 396" width="800" height="396" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Other projects"><title>Other projects</title><desc>Infographic of other projects: GenAI template, SVG to PNG, AWS CLI MCP, benchmark, RAG, LeetCode, trips, a web test and games.</desc>
+<rect width="800" height="396" rx="14" fill="#f6f8fc"/>
+<rect width="800" height="78" rx="14" fill="#141b41"/><rect y="60" width="800" height="18" fill="#141b41"/>
+<rect x="28" y="64" width="64" height="4" rx="2" fill="#03b5aa"/>
+<text x="28" y="38" font-size="24" fill="#fff" font-weight="700" text-anchor="start">Other projects</text>
+<text x="28" y="58" font-size="13" fill="#b8c2e0" font-weight="400" text-anchor="start">Templates, tools, experiments and side builds</text>
+<rect x="28" y="100" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="28" y="100" width="5" height="82" rx="2.5" fill="#03b5aa"/>
+<text x="46" y="127" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">GenAI App Template</text>
+<text x="46" y="146" font-size="11" fill="#03b5aa" font-weight="700" text-anchor="start">COOKIECUTTER · PYTHON</text>
+<text x="46" y="167" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Starter for GenAI backends</text>
+<rect x="278" y="100" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="278" y="100" width="5" height="82" rx="2.5" fill="#f79824"/>
+<text x="296" y="127" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">SVG to PNG</text>
+<text x="296" y="146" font-size="11" fill="#f79824" font-weight="700" text-anchor="start">CLI · API</text>
+<text x="296" y="167" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Traceable SVG → PNG conversion</text>
+<rect x="528" y="100" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="528" y="100" width="5" height="82" rx="2.5" fill="#306bac"/>
+<text x="546" y="127" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">AWS CLI MCP</text>
+<text x="546" y="146" font-size="11" fill="#306bac" font-weight="700" text-anchor="start">MCP · AWS · DDD</text>
+<text x="546" y="167" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Agent that runs AWS CLI via MCP</text>
+<rect x="28" y="196" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="28" y="196" width="5" height="82" rx="2.5" fill="#fdca40"/>
+<text x="46" y="223" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">OpenAI vs LangChain</text>
+<text x="46" y="242" font-size="11" fill="#f79824" font-weight="700" text-anchor="start">BENCHMARK</text>
+<text x="46" y="263" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Azure OpenAI vs LangChain</text>
+<rect x="278" y="196" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="278" y="196" width="5" height="82" rx="2.5" fill="#03b5aa"/>
+<text x="296" y="223" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">Basic RAG</text>
+<text x="296" y="242" font-size="11" fill="#03b5aa" font-weight="700" text-anchor="start">RAG · PYTHON</text>
+<text x="296" y="263" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Minimal retrieval-augmented system</text>
+<rect x="528" y="196" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="528" y="196" width="5" height="82" rx="2.5" fill="#f79824"/>
+<text x="546" y="223" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">LeetCode</text>
+<text x="546" y="242" font-size="11" fill="#f79824" font-weight="700" text-anchor="start">ALGORITHMS</text>
+<text x="546" y="263" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Solved challenges</text>
+<rect x="28" y="292" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="28" y="292" width="5" height="82" rx="2.5" fill="#306bac"/>
+<text x="46" y="319" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">Trip itineraries</text>
+<text x="46" y="338" font-size="11" fill="#306bac" font-weight="700" text-anchor="start">STATIC SITES · PAGES</text>
+<text x="46" y="359" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Malta, Egypt and Vietnam plans</text>
+<rect x="278" y="292" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="278" y="292" width="5" height="82" rx="2.5" fill="#fdca40"/>
+<text x="296" y="319" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">Political affinity test</text>
+<text x="296" y="338" font-size="11" fill="#f79824" font-weight="700" text-anchor="start">WEB APP</text>
+<text x="296" y="359" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Test afinidad política 29N</text>
+<rect x="528" y="292" width="236" height="82" rx="10" fill="#ffffff" stroke="#dde3f0"/><rect x="528" y="292" width="5" height="82" rx="2.5" fill="#03b5aa"/>
+<text x="546" y="319" font-size="15" fill="#141b41" font-weight="700" text-anchor="start">My Games</text>
+<text x="546" y="338" font-size="11" fill="#03b5aa" font-weight="700" text-anchor="start">REACT · REACT NATIVE</text>
+<text x="546" y="359" font-size="12" fill="#5b6482" font-weight="400" text-anchor="start">Web and native game library</text>
+</svg>
