@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 104" width="800" height="104" role="img" aria-label="Andrés Herencia"><title>Andrés Herencia</title><desc>Profile banner.</desc><style>
+text{font-family:'Source Sans 3','Source Sans Pro',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff} .tint{fill:#e1f0f7} .ink{fill:#000000} .muted{fill:#232f3e}
+.head{fill:#b4bcff} .acc{fill:#006a9c} .rule{stroke:#007eb9}
+.head{fill:#010259}
+@media (prefers-color-scheme:dark){
+ .bg{fill:#0f1722} .tint{fill:#16303f} .ink{fill:#f2f5f9} .muted{fill:#b8c4d2}
+ .head{fill:#b4bcff} .acc{fill:#4db3e6} .rule{stroke:#4db3e6}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#010259"/><stop offset="1" stop-color="#012776"/></linearGradient></defs><rect width="800" height="104" class="bg"/><rect width="800" height="104" fill="url(#g)"/><text x="400.0" y="42" font-size="33.17" class="" font-weight="700" text-anchor="middle" fill="#ffffff" style="letter-spacing:0">ANDRÉS HERENCIA</text><text x="400.0" y="68" font-size="14.67" class="" font-weight="700" text-anchor="middle" fill="#ffffff">Forward Deployed AI Engineer  |  2 x AWS-Certified  |  + 5 years designing &amp; building AI-driven products</text><text x="400.0" y="90" font-size="13.33" class="" font-weight="400" text-anchor="middle" fill="#ffffff">Madrid, Spain  |  andresherencia2000@gmail.com  |  linkedin.com/in/andres-herencia  |  github.com/andreshere00</text></svg>
