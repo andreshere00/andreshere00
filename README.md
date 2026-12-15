@@ -44,7 +44,7 @@
 
 ## Links
 
-[LaLiga Fantasy Builder](https://fantasybuilder.es) · [Assets & Funds](https://github.com/Assets-Funds/assets-and-funds) · [SplitterMR](https://github.com/andreshere00/Splitter_MR) ([docs](https://andreshere00.github.io/Splitter_MR/), [PyPI](https://pypi.org/project/splitter-mr/)) · [TFM-LLM](https://github.com/andreshere00/TFM-LLM) · [ML use cases](https://github.com/andreshere00/ML-use-cases) · [GenAI App Template](https://github.com/andreshere00/GenAI-app-template) · [AWS CLI MCP](https://github.com/andreshere00/aws_cli_mcp) · [SVG-to-PNG](https://github.com/andreshere00/SVG-to-PNG)
+[LaLiga Fantasy Builder](https://github.com/andreshere00/LaLiga-Fantasy-Builder) · [Assets & Funds](https://github.com/Assets-Funds/assets-and-funds) · [SplitterMR](https://github.com/andreshere00/Splitter_MR) ([docs](https://andreshere00.github.io/Splitter_MR/), [PyPI](https://pypi.org/project/splitter-mr/)) · [TFM-LLM](https://github.com/andreshere00/TFM-LLM) · [ML use cases](https://github.com/andreshere00/ML-use-cases) · [GenAI App Template](https://github.com/andreshere00/GenAI-app-template) · [AWS CLI MCP](https://github.com/andreshere00/aws_cli_mcp) · [SVG-to-PNG](https://github.com/andreshere00/SVG-to-PNG)
 
 ## Contact
 
