@@ -110,56 +110,37 @@ Forward Deployed AI Engineer at Moody's (InnoIT). Over **5 years** designing and
 
 ## Projects
 
+<p align="center"><img src="assets/portfolio.svg" alt="Portfolio: main projects (LaLiga Fantasy Builder, Assets & Funds, SplitterMR), work experience, and education and talks at UPM and InnoIT" width="100%" /></p>
+
 ### Main projects
 
-#### [LaLiga Fantasy Builder](https://github.com/andreshere00/LaLiga-Fantasy-Builder) · [fantasybuilder.es](https://fantasybuilder.es)
-> Live full-stack web app to build lineups, follow the market and automate buy/sell rules in LaLiga Fantasy. Five microservices (React 19 + TypeScript frontend, FastAPI backend), deployed on Google Cloud with Terraform and GitHub Actions.
+| Project | What it is |
+| --- | --- |
+| [LaLiga Fantasy Builder](https://github.com/andreshere00/LaLiga-Fantasy-Builder) · [fantasybuilder.es](https://fantasybuilder.es) | Live full-stack app to build lineups, follow the market and automate buy/sell rules in LaLiga Fantasy. Five microservices (**React 19**, **FastAPI**), deployed on Google Cloud with **Terraform**. |
+| [Assets & Funds](https://github.com/Assets-Funds/assets-and-funds) | Read-only app that gathers banks, neobanks and brokers: net worth, positions, orders and documents, with a privacy mode and encrypted credentials. **Next.js** + **FastAPI** + PostgreSQL. |
+| [SplitterMR](https://github.com/andreshere00/Splitter_MR) · [Docs](https://andreshere00.github.io/Splitter_MR/) · [PyPI](https://pypi.org/project/splitter-mr/) | Open-source Python library that turns documents into LLM-friendly Markdown chunks: Readers (Docling, MarkItDown, Textract), many splitting strategies, vision models, embeddings and an optional REST/MCP server. |
 
-#### [Assets & Funds](https://github.com/Assets-Funds/assets-and-funds)
-> Read-only app that gathers banks, neobanks and brokers in one place: net worth, positions, orders and documents, with a privacy mode and encrypted credentials. Next.js + FastAPI + PostgreSQL.
-
-### Personal project
-
-#### [SplitterMR](https://github.com/andreshere00/Splitter_MR) · [Docs](https://andreshere00.github.io/Splitter_MR/) · [PyPI](https://pypi.org/project/splitter-mr/)
 [![Stars](https://img.shields.io/github/stars/andreshere00/Splitter_MR?style=flat-square&color=010259)](https://github.com/andreshere00/Splitter_MR/stargazers)
 [![Forks](https://img.shields.io/github/forks/andreshere00/Splitter_MR?style=flat-square&color=007eb9)](https://github.com/andreshere00/Splitter_MR/network/members)
 [![PyPI](https://img.shields.io/pypi/v/splitter-mr?style=flat-square&color=232f3e)](https://pypi.org/project/splitter-mr/)
 
-> Open-source Python library that turns documents into LLM-friendly Markdown chunks: Readers (Docling, MarkItDown, Textract), a wide set of splitting strategies, vision models and embeddings, plus an optional REST/MCP server. Used to build internal projects at Minsait.
+### Education and talks
 
----
-
-## Other work
-
-### Theory: master's degree
-<p align="center"><img src="assets/theory.svg" alt="Infographic: master's degree projects" width="100%" /></p>
-
-| Project | Topic |
+| Where | Project |
 | --- | --- |
-| [TFM-LLM](https://github.com/andreshere00/TFM-LLM) | Master's thesis (9.8/10): Transformer mathematics and an LLM for mental health counseling |
-| [PCA-CNN Intrusion Detection](https://github.com/andreshere00/PCA-CNN-for-Intrusion-Detection-System) | PCA + CNN intrusion detection system |
-| [Monte Carlo Techniques](https://github.com/andreshere00/MonteCarlo-Techniques) | Simulation methods for the TMON subject |
-
-### Business: InnoIT and use cases
-<p align="center"><img src="assets/business.svg" alt="Infographic: business results and use cases" width="100%" /></p>
-
-| Project | Topic |
-| --- | --- |
-| [ML use cases](https://github.com/andreshere00/ML-use-cases) | Real-company ML and GenAI cases (idealista, Cabify, Spotify, Uber) as slides, notebooks and simulators |
-| Roles of AI, Data & Software | InnoIT talk that helps HR and business teams tell technical profiles apart |
-| PresentIA | MVP that turns prompts and media into editable PowerPoint decks, delivered for InnoIT |
+| UPM + UCM | [TFM-LLM](https://github.com/andreshere00/TFM-LLM) (thesis, **9.8/10**), [PCA-CNN Intrusion Detection](https://github.com/andreshere00/PCA-CNN-for-Intrusion-Detection-System), [Monte Carlo Techniques](https://github.com/andreshere00/MonteCarlo-Techniques), Multivariate Analysis and Regression (private) |
+| InnoIT | [ML use cases](https://github.com/andreshere00/ML-use-cases), talk "Roles of AI, Data & Software" and PresentIA (private) |
 
 ### Other projects
-<p align="center"><img src="assets/other.svg" alt="Infographic: other projects" width="100%" /></p>
 
-| Project | Topic |
+| Project | What it is |
 | --- | --- |
 | [GenAI App Template](https://github.com/andreshere00/GenAI-app-template) | Cookiecutter template for GenAI backends in Python |
 | [SVG-to-PNG](https://github.com/andreshere00/SVG-to-PNG) | CLI/API for traceable SVG to PNG conversion |
 | [AWS CLI MCP](https://github.com/andreshere00/aws_cli_mcp) | Agent that runs AWS CLI instructions through MCP |
 | [OpenAI vs LangChain benchmark](https://github.com/andreshere00/benchmark_openai) | Azure OpenAI compared with LangChain |
 | [Basic RAG](https://github.com/andreshere00/basic-rag) | Minimal retrieval-augmented generation system |
-| [Trip itineraries](https://github.com/andreshere00/vietnam-trip) | Interactive plans for [Vietnam](https://github.com/andreshere00/vietnam-trip), [Egypt](https://github.com/andreshere00/egypt-trip) and [Malta](https://github.com/andreshere00/malta-trip) |
+| Trip itineraries | [Vietnam](https://github.com/andreshere00/vietnam-trip), [Egypt](https://github.com/andreshere00/egypt-trip) and [Malta](https://github.com/andreshere00/malta-trip) |
 
 ---
 
